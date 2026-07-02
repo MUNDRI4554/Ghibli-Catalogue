@@ -1,0 +1,19 @@
+.underline{
+    text-decoration: underline;
+    font-family: "myfont";
+    font-size: 30px;
+}
+
+.desc
+{
+    font-family: "myfont";
+    font-size: 20px;
+    text-align: justify;
+}
+
+.under{
+    text-decoration: underline;
+    font-family: "myfont";
+    font-size: 23px;
+    text-align: left;
+}

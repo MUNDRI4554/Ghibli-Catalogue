@@ -1,0 +1,11 @@
+<div class="card margin height" style="width: 18rem;">
+  <img src="{{data.image}}" class="card-img-top heightimage" alt="...">
+  <div class="card-body">
+    <h5 class="card-title font">{{data.title}}</h5>
+    <p class="font">Release Date: [{{data.release_date}}]</p>
+    <p class="font">Rotten Tomatoes Score: {{data.rt_score}}🍅</p>
+    <!---<p class="font">{{data.rating.rate}}⭐</p>
+    <p class="font">Buy Count: {{data.rating.count}}💰</p> -->
+    <a [routerLink]="['/single-page' , data.id]" class="btn btn-primary font">View Info</a>
+  </div>
+</div>
